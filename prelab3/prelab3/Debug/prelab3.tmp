@@ -1,0 +1,34 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\M328PDEF.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\Debug\prelab3.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>prelab3.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>prelab3.map</FILE>
+  <FILE>prelab3.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <INICIO><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\main.asm</FILE><LINE>19</LINE></INICIO>
+  <ISR_BOTONES><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\main.asm</FILE><LINE>91</LINE></ISR_BOTONES>
+  <MOSTRAR_LEDS><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\main.asm</FILE><LINE>126</LINE></MOSTRAR_LEDS>
+  <PRINCIPAL><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\main.asm</FILE><LINE>62</LINE></PRINCIPAL>
+  <REVISAR_BAJAR><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\main.asm</FILE><LINE>74</LINE></REVISAR_BAJAR>
+  <REVISAR_PC1_ISR><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\main.asm</FILE><LINE>109</LINE></REVISAR_PC1_ISR>
+  <SALIR_ISR><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab3\prelab3\prelab3\main.asm</FILE><LINE>120</LINE></SALIR_ISR>
+ </LABELS>
+</ASSEMBLER_INFO>
